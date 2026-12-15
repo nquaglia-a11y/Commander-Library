@@ -1,20 +1,53 @@
 {
  "deck": "hashaton",
- "researchedAt": "2026-10-31",
- "method": "Each set searched for Esper discard, graveyard and copy cards, then checked against EDHREC (main page and self-discard, reanimator and zombie themes), the most-viewed Bracket 3 Hashaton decks on Archidekt, and the most-liked and 23 most recently updated Bracket 2-3 Hashaton decks on Moxfield",
+ "researchedAt": "2026-12-15",
+ "method": "Each set searched for Esper discard, graveyard and copy cards, then checked against EDHREC (main page and self-discard, reanimator and zombie themes), the most-viewed Bracket 3 Hashaton decks on Archidekt, and the most-liked and 23 most recently updated Bracket 2-3 Hashaton decks on Moxfield Refreshed 2026-12-15 for Star Trek, Star Trek Commander and Mystery Booster Commander Edition: every new card was screened against the deck, then cross-checked against EDHREC's new-cards lists (commander page and main theme page) and the number of Archidekt decks for this commander that run it. Game Changers list as updated on 2026-12-14.",
  "rules": [
   "Bracket 2-3",
   "No Game Changers"
  ],
- "summary": "Hashaton copies every creature card you discard as a 4/4 Zombie for {2}{U}, and the copy keeps the card's abilities. So the best new cards are cheap ways to discard (looting, connive, landcycling creatures) and big creatures whose abilities are great on a 4/4 body. The green badge means 3 or more community sources include the card; \"Claude's pick\" means I found it in the set but no Hashaton list uses it yet, which is where the less obvious ideas are.",
+ "summary": "Star Trek update: Armus, Skin of Evil is the standout (it discards itself as removal and becomes a 4/4 discard engine), and Replicator copies your best Zombie each turn. Consecrated Sphinx is back in the EDHREC list because it stopped being a Game Changer on Dec 14. Hashaton copies every creature card you discard as a 4/4 Zombie for {2}{U}, and the copy keeps the card's abilities. So the best new cards are cheap ways to discard (looting, connive, landcycling creatures) and big creatures whose abilities are great on a 4/4 body. The green badge means 3 or more community sources include the card; \"Claude's pick\" means I found it in the set but no Hashaton list uses it yet, which is where the less obvious ideas are.",
  "sets": [
   {
    "code": "edhrec",
    "name": "EDHREC Recommendations",
    "released": "All sets",
    "kind": "edhrec",
-   "note": "Cards Hashaton players commonly run in Bracket 2 and 3 that aren't in your deck, from EDHREC's bracket pages and average decks. Game Changers removed (Consecrated Sphinx, Smothering Tithe, Rhystic Study, Fierce Guardianship, Cyclonic Rift, Teferi's Protection, Demonic Tutor, Farewell). Sorted by how often they're played.",
+   "note": "Cards Hashaton players commonly run in Bracket 2 and 3 that aren't in your deck, from EDHREC's bracket pages and average decks. Game Changers removed (Smothering Tithe, Rhystic Study, Fierce Guardianship, Cyclonic Rift, Teferi's Protection, Demonic Tutor, Farewell). Consecrated Sphinx was added back on December 15, 2026: it stopped being a Game Changer on December 14. Sorted by how often they're played.",
    "picks": [
+    {
+     "name": "Consecrated Sphinx",
+     "tier": "strong",
+     "why": "No longer a Game Changer since the December 14, 2026 Commander update, so it fits your Bracket 2-3 rules now. Played in 33% of Bracket 3 Hashaton decks (975 of 2961) and 480 Archidekt Hashaton decks. Six mana to cast, or discard it and Hashaton gives you a 4/4 copy that still draws two whenever an opponent draws.",
+     "sources": [
+      {
+       "label": "EDHREC Hashaton, Bracket 3: 975 of 2961 decks",
+       "url": "https://edhrec.com/commanders/hashaton-scarabs-fist/upgraded",
+       "kind": "community"
+      },
+      {
+       "label": "EDHREC Hashaton, all decks: 11841 of 30110",
+       "url": "https://edhrec.com/commanders/hashaton-scarabs-fist",
+       "kind": "community"
+      },
+      {
+       "label": "Archidekt: 480 Hashaton decks run it",
+       "url": "https://archidekt.com/search/decks?commanderName=Hashaton%2C%20Scarab%27s%20Fist&cardName=Consecrated%20Sphinx&orderBy=-updatedAt",
+       "kind": "community"
+      },
+      {
+       "label": "Commander Brackets update, December 14, 2026",
+       "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+       "kind": "analysis"
+      }
+     ],
+     "edhrec": {
+      "b3": 33
+     },
+     "cut": "Inspired Sphinx",
+     "cutWhy": "a weaker six-mana card-draw flier",
+     "group": "Creature"
+    },
     {
      "name": "Talisman of Dominance",
      "tier": "strong",
@@ -3456,6 +3489,151 @@
       "n": 2,
       "of": 3
      }
+    }
+   ]
+  },
+  {
+   "code": "trk",
+   "name": "Star Trek",
+   "released": "2026-11-13",
+   "note": "Star Trek and the four Star Trek Commander decks, released November 13, 2026. Every new card was checked against this deck's plan, EDHREC's new-cards lists for the commander and its main theme, and how many Archidekt decks for this commander run it.",
+   "picks": [
+    {
+     "name": "Armus, Skin of Evil",
+     "tier": "strong",
+     "why": "Built to be discarded. Pay {2}{B} and discard it to give a creature -4/-4, then Hashaton turns it into a 4/4 Zombie with menace that makes an opponent discard two cards at each of your end steps. Removal and a discard engine in one card.",
+     "cut": "Skirge Familiar",
+     "cutWhy": "a 5-mana discard outlet; Armus discards itself and does more",
+     "sources": [
+      {
+       "label": "Archidekt: 5 Hashaton decks run it",
+       "url": "https://archidekt.com/search/decks?commanderName=Hashaton%2C%20Scarab%27s%20Fist&cardName=Armus%2C%20Skin%20of%20Evil&orderBy=-updatedAt",
+       "kind": "community"
+      }
+     ]
+    },
+    {
+     "name": "Replicator",
+     "tier": "strong",
+     "why": "{2}, {T}: make a copy of a token you control. Your Hashaton Zombies are tokens that keep the discarded creature's abilities, so this copies your best one every turn (a second Grave Titan or Gray Merchant copy). Comes with a Food.",
+     "cut": "Macabre Waltz",
+     "cutWhy": "the weakest of the discard spells",
+     "sources": [
+      {
+       "label": "EDHREC Hashaton: 55 of 3687 decks since release (1.5%)",
+       "url": "https://edhrec.com/commanders/hashaton-scarabs-fist",
+       "kind": "community"
+      },
+      {
+       "label": "Archidekt: 38 Hashaton decks run it",
+       "url": "https://archidekt.com/search/decks?commanderName=Hashaton%2C%20Scarab%27s%20Fist&cardName=Replicator&orderBy=-updatedAt",
+       "kind": "community"
+      }
+     ]
+    },
+    {
+     "name": "Anthropological Mission",
+     "tier": "consider",
+     "why": "Each noncreature spell draws a card and then discards one until it has three quest counters, so your first few spells each loot a creature into Hashaton. The most-played new card in Hashaton decks so far.",
+     "cut": "Distant Melody",
+     "cutWhy": "draw that depends on Zombies already being out",
+     "sources": [
+      {
+       "label": "EDHREC Hashaton: 90 of 3531 decks since release (2.5%)",
+       "url": "https://edhrec.com/commanders/hashaton-scarabs-fist",
+       "kind": "community"
+      },
+      {
+       "label": "Archidekt: 27 Hashaton decks run it",
+       "url": "https://archidekt.com/search/decks?commanderName=Hashaton%2C%20Scarab%27s%20Fist&cardName=Anthropological%20Mission&orderBy=-updatedAt",
+       "kind": "community"
+      }
+     ]
+    },
+    {
+     "name": "The Borg Queen",
+     "tier": "consider",
+     "why": "Seven mana is a lot to cast, but discarded it becomes a 4/4 Zombie whose enter and attack triggers steal the first creature from an opponent's library. Hardcast, your artifact creatures get +2/+2.",
+     "cut": "Isperia, Supreme Judge",
+     "cutWhy": "a big flier that does less when discarded",
+     "sources": [
+      {
+       "label": "EDHREC Hashaton: 43 of 3687 decks since release (1.2%)",
+       "url": "https://edhrec.com/commanders/hashaton-scarabs-fist",
+       "kind": "community"
+      },
+      {
+       "label": "Archidekt: 24 Hashaton decks run it",
+       "url": "https://archidekt.com/search/decks?commanderName=Hashaton%2C%20Scarab%27s%20Fist&cardName=The%20Borg%20Queen&orderBy=-updatedAt",
+       "kind": "community"
+      }
+     ]
+    },
+    {
+     "name": "Voq, Torchbearer",
+     "tier": "consider",
+     "why": "Four mana clone of any creature card in any graveyard, with menace. Copies the creature you just discarded, or the best thing an opponent lost.",
+     "cut": "Sandstone Oracle",
+     "cutWhy": "a card-draw creature that is easy to replace",
+     "sources": [
+      {
+       "label": "EDHREC Hashaton: 21 of 3298 decks since release (0.6%)",
+       "url": "https://edhrec.com/commanders/hashaton-scarabs-fist",
+       "kind": "community"
+      },
+      {
+       "label": "Archidekt: 10 Hashaton decks run it",
+       "url": "https://archidekt.com/search/decks?commanderName=Hashaton%2C%20Scarab%27s%20Fist&cardName=Voq%2C%20Torchbearer&orderBy=-updatedAt",
+       "kind": "community"
+      }
+     ]
+    },
+    {
+     "name": "Rogue Artificial Intelligence",
+     "tier": "consider",
+     "why": "A 6/5 with basic landcycling {2}. Cycling it fixes your mana and discards a creature, so Hashaton gives you a 4/4 that gains 3 life or surveils 2 when it enters.",
+     "cut": "Putrid Imp",
+     "cutWhy": "a free discard outlet that leaves no card behind",
+     "sources": [
+      {
+       "label": "Archidekt: 2 Hashaton decks run it",
+       "url": "https://archidekt.com/search/decks?commanderName=Hashaton%2C%20Scarab%27s%20Fist&cardName=Rogue%20Artificial%20Intelligence&orderBy=-updatedAt",
+       "kind": "community"
+      }
+     ]
+    },
+    {
+     "name": "The Unicomplex",
+     "tier": "consider",
+     "why": "A Swamp that enters untapped once you have two other lands and then either surveils 1 or puts a creature card from your graveyard on top of your library.",
+     "cut": "Swamp",
+     "cutWhy": "a basic with no upside",
+     "sources": [
+      {
+       "label": "EDHREC Hashaton: 34 of 3687 decks since release (0.9%)",
+       "url": "https://edhrec.com/commanders/hashaton-scarabs-fist",
+       "kind": "community"
+      },
+      {
+       "label": "Archidekt: 22 Hashaton decks run it",
+       "url": "https://archidekt.com/search/decks?commanderName=Hashaton%2C%20Scarab%27s%20Fist&cardName=The%20Unicomplex&orderBy=-updatedAt",
+       "kind": "community"
+      }
+     ]
+    }
+   ],
+   "skipped": [
+    {
+     "name": "Seven of Nine, Tertiary Adjunct",
+     "reason": "A repeatable loot, but it is a 3-mana Merfolk Looter you already have the 1-mana version of. Only 1 Archidekt Hashaton deck runs it."
+    },
+    {
+     "name": "Humpback Whales",
+     "reason": "Landcycling creature like Rogue Artificial Intelligence, but no Hashaton list runs it and its body does less as a 4/4 copy."
+    },
+    {
+     "name": "Free Borg Revolutionaries",
+     "reason": "Same landcycling idea, but the copy's one-turn pump is weak. No Hashaton list runs it."
     }
    ]
   },

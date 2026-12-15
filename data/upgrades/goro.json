@@ -1,12 +1,12 @@
 {
   "deck": "goro",
-  "researchedAt": "2026-11-01",
-  "method": "Every non-reprint card from Lorwyn Eclipsed through Reality Fracture (and their Commander decks) was checked against the 20 most recently updated Bracket 2-3 Goro-Goro decks on Moxfield and EDHREC's Goro-Goro pages, then filtered for creatures that attack the turn they enter (haste, ninjutsu, sneak). Game Changers excluded.",
+  "researchedAt": "2026-12-15",
+  "method": "Every non-reprint card from Lorwyn Eclipsed through Reality Fracture (and their Commander decks) was checked against the 20 most recently updated Bracket 2-3 Goro-Goro decks on Moxfield and EDHREC's Goro-Goro pages, then filtered for creatures that attack the turn they enter (haste, ninjutsu, sneak). Game Changers excluded. Refreshed 2026-12-15 for Star Trek, Star Trek Commander and Mystery Booster Commander Edition: every new card was screened against the deck, then cross-checked against EDHREC's new-cards lists (commander page and main theme page) and the number of Archidekt decks for this commander that run it. Game Changers list as updated on 2026-12-14. Every pick from earlier sets now also shows how many Archidekt decks for this commander run it (Archidekt deck counts checked 2026-12-15).",
   "rules": [
     "Bracket 2-3",
     "No Game Changers"
   ],
-  "summary": "Goro-Goro makes a 5/5 Dragon when creatures that entered this turn connect. Haste for the team (Samut) and the Turtles sneak cards, which put creatures in attacking, are the clear upgrades. The badge on each card counts the sources that include it; \"Claude's pick\" means no list runs it yet.",
+  "summary": "Star Trek update: D-7 Battle Cruiser and L'Rell make a hasty token every combat, which is a fresh creature for Goro-Goro's Dragon trigger each turn. Goro-Goro makes a 5/5 Dragon when creatures that entered this turn connect. Haste for the team (Samut) and the Turtles sneak cards, which put creatures in attacking, are the clear upgrades. The badge on each card counts the sources that include it; \"Claude's pick\" means no list runs it yet.",
   "sets": [
     {
       "code": "edhrec",
@@ -2626,6 +2626,115 @@
       ]
     },
     {
+      "code": "trk",
+      "name": "Star Trek",
+      "released": "2026-11-13",
+      "note": "Star Trek and the four Star Trek Commander decks, released November 13, 2026. Every new card was checked against this deck's plan, EDHREC's new-cards lists for the commander and its main theme, and how many Archidekt decks for this commander run it.",
+      "picks": [
+        {
+          "name": "D-7 Battle Cruiser",
+          "tier": "strong",
+          "why": "Two mana. Once it has three charge counters it makes a 2/1 hasty Klingon at the start of every combat. That token entered this turn, so if it connects Goro-Goro makes a 5/5 Dragon, and it is free ninjutsu fodder.",
+          "cut": "Sprite Dragon",
+          "cutWhy": "a small threat that does not enter each turn",
+          "sources": [
+            {
+              "label": "EDHREC Goro-Goro: 44 of 1062 decks since release (4.1%)",
+              "url": "https://edhrec.com/commanders/goro-goro-and-satoru",
+              "kind": "community"
+            },
+            {
+              "label": "EDHREC Goro-Goro Ninjas theme: 4 of 48 decks",
+              "url": "https://edhrec.com/commanders/goro-goro-and-satoru/ninjas",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 21 Goro-Goro decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Goro-Goro%20and%20Satoru&cardName=D-7%20Battle%20Cruiser&orderBy=-updatedAt",
+              "kind": "community"
+            }
+          ]
+        },
+        {
+          "name": "L'Rell, Fierce Visionary",
+          "tier": "strong",
+          "why": "Makes a hasty 2/1 Klingon at the start of every combat with no setup, and can sacrifice it afterwards to surveil. A new creature attacking every turn is exactly what Goro-Goro wants.",
+          "cut": "Determined Iteration",
+          "cutWhy": "a similar effect that needs a creature to copy",
+          "sources": [
+            {
+              "label": "EDHREC Goro-Goro: 13 of 1062 decks since release (1.2%)",
+              "url": "https://edhrec.com/commanders/goro-goro-and-satoru",
+              "kind": "community"
+            },
+            {
+              "label": "EDHREC Goro-Goro Ninjas theme: 1 of 48 decks",
+              "url": "https://edhrec.com/commanders/goro-goro-and-satoru/ninjas",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 12 Goro-Goro decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Goro-Goro%20and%20Satoru&cardName=L%27Rell%2C%20Fierce%20Visionary&orderBy=-updatedAt",
+              "kind": "community"
+            }
+          ]
+        },
+        {
+          "name": "Boss Uramon, Shadow's Reach",
+          "tier": "consider",
+          "why": "Attacking Ninjas and Rogues have deathtouch, and each one that hits a player makes a 1/1 Rat Rogue. Shadow makes Boss Uramon itself nearly unblockable.",
+          "cut": "Tormented Soul",
+          "cutWhy": "a 1/1 that only gets in",
+          "sources": [
+            {
+              "label": "EDHREC Goro-Goro: 22 of 2166 decks since release (1.0%)",
+              "url": "https://edhrec.com/commanders/goro-goro-and-satoru",
+              "kind": "community"
+            },
+            {
+              "label": "EDHREC Goro-Goro Ninjas theme: 2 of 82 decks",
+              "url": "https://edhrec.com/commanders/goro-goro-and-satoru/ninjas",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 8 Goro-Goro decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Goro-Goro%20and%20Satoru&cardName=Boss%20Uramon%2C%20Shadow%27s%20Reach&orderBy=-updatedAt",
+              "kind": "community"
+            }
+          ]
+        },
+        {
+          "name": "Lwaxana Troi, Charming Guest",
+          "tier": "consider",
+          "why": "Tap her targeting Goro-Goro and its triggers happen twice while she stays tapped: two 5/5 Dragons per connection.",
+          "cut": "Talisman of Dominance",
+          "cutWhy": "you have plenty of mana rocks",
+          "sources": [
+            {
+              "label": "EDHREC Goro-Goro: 11 of 982 decks since release (1.1%)",
+              "url": "https://edhrec.com/commanders/goro-goro-and-satoru",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 3 Goro-Goro decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Goro-Goro%20and%20Satoru&cardName=Lwaxana%20Troi%2C%20Charming%20Guest&orderBy=-updatedAt",
+              "kind": "community"
+            }
+          ]
+        }
+      ],
+      "skipped": [
+        {
+          "name": "Gray and Adira, Forever Joined",
+          "reason": "Hasty copies need a noncreature spell first. 1 Archidekt Goro-Goro deck."
+        },
+        {
+          "name": "Reg Barclay, Fidgety Fantasist",
+          "reason": "Good copy engine, but no Goro-Goro list runs it yet."
+        }
+      ]
+    },
+    {
       "code": "fra",
       "name": "Reality Fracture",
       "released": "2026-10-02",
@@ -2638,6 +2747,11 @@
             {
               "label": "Moxfield: 8 of 20 recent Bracket 2-3 Goro-Goro lists",
               "url": "https://moxfield.com/decks/public?q=Goro-Goro",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 139 Goro-Goro decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Goro-Goro%20and%20Satoru&cardName=Samut%2C%20Hazoret%27s%20Champion&orderBy=-updatedAt",
               "kind": "community"
             }
           ],
@@ -2652,6 +2766,11 @@
             {
               "label": "Moxfield: 2 of 20 recent Bracket 2-3 Goro-Goro lists",
               "url": "https://moxfield.com/decks/public?q=Goro-Goro",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 14 Goro-Goro decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Goro-Goro%20and%20Satoru&cardName=Ingris%20Stingerquill&orderBy=-updatedAt",
               "kind": "community"
             }
           ],
@@ -2674,6 +2793,11 @@
               "label": "Moxfield: 7 of 20 recent Bracket 2-3 Goro-Goro lists",
               "url": "https://moxfield.com/decks/public?q=Goro-Goro",
               "kind": "community"
+            },
+            {
+              "label": "Archidekt: 172 Goro-Goro decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Goro-Goro%20and%20Satoru&cardName=Raphael%2C%20the%20Nightwatcher&orderBy=-updatedAt",
+              "kind": "community"
             }
           ],
           "cut": "Phoenix Chick",
@@ -2687,6 +2811,11 @@
             {
               "label": "Moxfield: 3 of 20 recent Bracket 2-3 Goro-Goro lists",
               "url": "https://moxfield.com/decks/public?q=Goro-Goro",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 44 Goro-Goro decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Goro-Goro%20and%20Satoru&cardName=Shredder%27s%20Technique&orderBy=-updatedAt",
               "kind": "community"
             }
           ],
@@ -2702,6 +2831,11 @@
               "label": "Moxfield: 2 of 20 recent Bracket 2-3 Goro-Goro lists",
               "url": "https://moxfield.com/decks/public?q=Goro-Goro",
               "kind": "community"
+            },
+            {
+              "label": "Archidekt: 27 Goro-Goro decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Goro-Goro%20and%20Satoru&cardName=Donatello%27s%20Technique&orderBy=-updatedAt",
+              "kind": "community"
             }
           ],
           "cut": "Sign in Blood",
@@ -2715,6 +2849,11 @@
             {
               "label": "Moxfield: 1 of 20 recent Bracket 2-3 Goro-Goro lists",
               "url": "https://moxfield.com/decks/public?q=Goro-Goro",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 56 Goro-Goro decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Goro-Goro%20and%20Satoru&cardName=Shark%20Shredder%2C%20Killer%20Clone&orderBy=-updatedAt",
               "kind": "community"
             }
           ],
@@ -2736,6 +2875,11 @@
             {
               "label": "Moxfield: 1 of 20 recent Bracket 2-3 Goro-Goro lists",
               "url": "https://moxfield.com/decks/public?q=Goro-Goro",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 2 Goro-Goro decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Goro-Goro%20and%20Satoru&cardName=Impolite%20Entrance&orderBy=-updatedAt",
               "kind": "community"
             }
           ],

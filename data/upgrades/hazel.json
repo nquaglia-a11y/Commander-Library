@@ -1,12 +1,12 @@
 {
   "deck": "hazel",
-  "researchedAt": "2026-11-01",
-  "method": "Every non-reprint card from Lorwyn Eclipsed through Reality Fracture (and their Commander decks) was checked against the 20 most recently updated Bracket 2-3 Hazel decks on Moxfield and EDHREC's Hazel pages, then filtered for tokens, Squirrels and sacrifice. Game Changers excluded.",
+  "researchedAt": "2026-12-15",
+  "method": "Every non-reprint card from Lorwyn Eclipsed through Reality Fracture (and their Commander decks) was checked against the 20 most recently updated Bracket 2-3 Hazel decks on Moxfield and EDHREC's Hazel pages, then filtered for tokens, Squirrels and sacrifice. Game Changers excluded. Refreshed 2026-12-15 for Star Trek, Star Trek Commander and Mystery Booster Commander Edition: every new card was screened against the deck, then cross-checked against EDHREC's new-cards lists (commander page and main theme page) and the number of Archidekt decks for this commander that run it. Game Changers list as updated on 2026-12-14. Every pick from earlier sets now also shows how many Archidekt decks for this commander run it (Archidekt deck counts checked 2026-12-15).",
   "rules": [
     "Bracket 2-3",
     "No Game Changers"
   ],
-  "summary": "Hazel copies a token each end step and doubles Squirrels, so The Unbeatable Squirrel Girl and changeling token makers are the top new cards. The badge on each card counts the sources that include it; \"Claude's pick\" means no list runs it yet.",
+  "summary": "Mystery Booster update: Meatsqueak, Hoard Lord is in most new Hazel lists. Replicator copies your best token each turn. Hazel copies a token each end step and doubles Squirrels, so The Unbeatable Squirrel Girl and changeling token makers are the top new cards. The badge on each card counts the sources that include it; \"Claude's pick\" means no list runs it yet.",
   "sets": [
     {
       "code": "edhrec",
@@ -1716,6 +1716,129 @@
       "picks": []
     },
     {
+      "code": "trk",
+      "name": "Star Trek",
+      "released": "2026-11-13",
+      "note": "Star Trek and the four Star Trek Commander decks, released November 13, 2026. Every new card was checked against this deck's plan, EDHREC's new-cards lists for the commander and its main theme, and how many Archidekt decks for this commander run it.",
+      "picks": [
+        {
+          "name": "Replicator",
+          "tier": "consider",
+          "why": "{2}, {T}: copy a token you control, so your best Squirrel or Food token doubles each turn. Makes a Food when it enters.",
+          "cut": "Idol of Oblivion",
+          "cutWhy": "slower card draw",
+          "sources": [
+            {
+              "label": "EDHREC Hazel: 35 of 1470 decks since release (2.4%)",
+              "url": "https://edhrec.com/commanders/hazel-of-the-rootbloom",
+              "kind": "community"
+            },
+            {
+              "label": "EDHREC Hazel Squirrels theme: 1 of 96 decks",
+              "url": "https://edhrec.com/commanders/hazel-of-the-rootbloom/squirrels",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 31 Hazel decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Hazel%20of%20the%20Rootbloom&cardName=Replicator&orderBy=-updatedAt",
+              "kind": "community"
+            }
+          ]
+        },
+        {
+          "name": "Stable Wormhole",
+          "tier": "consider",
+          "why": "Every time you attack, make a tapped New Planet land token that taps for any color. More tokens for Hazel and steady ramp.",
+          "cut": "Thornvault Forager",
+          "cutWhy": "a mana creature that dies easily",
+          "sources": [
+            {
+              "label": "EDHREC Hazel: 13 of 1283 decks since release (1.0%)",
+              "url": "https://edhrec.com/commanders/hazel-of-the-rootbloom",
+              "kind": "community"
+            },
+            {
+              "label": "EDHREC Hazel Squirrels theme: 1 of 87 decks",
+              "url": "https://edhrec.com/commanders/hazel-of-the-rootbloom/squirrels",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 14 Hazel decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Hazel%20of%20the%20Rootbloom&cardName=Stable%20Wormhole&orderBy=-updatedAt",
+              "kind": "community"
+            }
+          ]
+        },
+        {
+          "name": "Impossible Choice",
+          "tier": "consider",
+          "why": "Three-mana instant: destroy a creature (its owner gets two 1/1s) or draw two cards with each player losing 2 life, which your drain deck likes.",
+          "cut": "Saw in Half",
+          "cutWhy": "a trick that helps your own creatures less often",
+          "sources": [
+            {
+              "label": "EDHREC Hazel Squirrels theme: 1 of 95 decks",
+              "url": "https://edhrec.com/commanders/hazel-of-the-rootbloom/squirrels",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 3 Hazel decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Hazel%20of%20the%20Rootbloom&cardName=Impossible%20Choice&orderBy=-updatedAt",
+              "kind": "community"
+            }
+          ]
+        }
+      ],
+      "skipped": [
+        {
+          "name": "Holo-Engineer",
+          "reason": "Replaces every token you make with a 3/3 Illusion, so no more Squirrels or Food."
+        },
+        {
+          "name": "Temporal Anomaly",
+          "reason": "A colorless land with a slow mill ability. 1 Archidekt Hazel deck."
+        }
+      ]
+    },
+    {
+      "code": "mbc",
+      "name": "Mystery Booster Commander",
+      "released": "2026-11-13",
+      "note": "Mystery Booster Commander Edition, released November 13, 2026 (its new cards are Commander-legal). Same checks as Star Trek.",
+      "picks": [
+        {
+          "name": "Meatsqueak, Hoard Lord",
+          "tier": "strong",
+          "why": "A Squirrel that makes a Food whenever another creature dies (once a turn), and your Squirrels get +3/+3 for every seven Foods. The most-played new card in Hazel decks by far.",
+          "cut": "Squirrel Mob",
+          "cutWhy": "a Squirrel payoff that does less",
+          "sources": [
+            {
+              "label": "EDHREC Hazel: 326 of 3279 decks since release (9.9%)",
+              "url": "https://edhrec.com/commanders/hazel-of-the-rootbloom",
+              "kind": "community"
+            },
+            {
+              "label": "EDHREC Hazel Squirrels theme: 15 of 186 decks",
+              "url": "https://edhrec.com/commanders/hazel-of-the-rootbloom/squirrels",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 156 Hazel decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Hazel%20of%20the%20Rootbloom&cardName=Meatsqueak%2C%20Hoard%20Lord&orderBy=-updatedAt",
+              "kind": "community"
+            }
+          ]
+        }
+      ],
+      "skipped": [
+        {
+          "name": "Euru, Acorn Scrounger",
+          "reason": "In 47 Hazel decks on EDHREC, but its main ability makes a Chitterspitter, which you already run. Check its rulings on Scryfall before buying."
+        }
+      ]
+    },
+    {
       "code": "hob",
       "name": "The Hobbit",
       "released": "2026-08",
@@ -1728,6 +1851,11 @@
             {
               "label": "Moxfield: 3 of 20 recent Bracket 2-3 Hazel lists",
               "url": "https://moxfield.com/decks/public?q=Hazel",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 33 Hazel decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Hazel%20of%20the%20Rootbloom&cardName=The%20Sackville-Bagginses&orderBy=-updatedAt",
               "kind": "community"
             }
           ],
@@ -1760,6 +1888,11 @@
               "label": "Moxfield: 12 of 20 recent Bracket 2-3 Hazel lists",
               "url": "https://moxfield.com/decks/public?q=Hazel",
               "kind": "community"
+            },
+            {
+              "label": "Archidekt: 555 Hazel decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Hazel%20of%20the%20Rootbloom&cardName=The%20Unbeatable%20Squirrel%20Girl&orderBy=-updatedAt",
+              "kind": "community"
             }
           ],
           "cut": "Verdant Force",
@@ -1778,6 +1911,11 @@
             {
               "label": "Moxfield: 3 of 20 recent Bracket 2-3 Hazel lists",
               "url": "https://moxfield.com/decks/public?q=Hazel",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 278 Hazel decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Hazel%20of%20the%20Rootbloom&cardName=Tippy-Toe%2C%20Terrific%20Partner&orderBy=-updatedAt",
               "kind": "community"
             }
           ],
@@ -1805,6 +1943,11 @@
               "label": "Moxfield: 6 of 20 recent Bracket 2-3 Hazel lists",
               "url": "https://moxfield.com/decks/public?q=Hazel",
               "kind": "community"
+            },
+            {
+              "label": "Archidekt: 202 Hazel decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Hazel%20of%20the%20Rootbloom&cardName=Cauldron%20of%20Essence&orderBy=-updatedAt",
+              "kind": "community"
             }
           ],
           "cut": "Gruesome Fate",
@@ -1825,6 +1968,11 @@
             {
               "label": "Moxfield: 2 of 20 recent Bracket 2-3 Hazel lists",
               "url": "https://moxfield.com/decks/public?q=Hazel",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 107 Hazel decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Hazel%20of%20the%20Rootbloom&cardName=Ninja%20Pizza&orderBy=-updatedAt",
               "kind": "community"
             }
           ],
@@ -1847,6 +1995,11 @@
               "label": "Moxfield: 7 of 20 recent Bracket 2-3 Hazel lists",
               "url": "https://moxfield.com/decks/public?q=Hazel",
               "kind": "community"
+            },
+            {
+              "label": "Archidekt: 139 Hazel decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Hazel%20of%20the%20Rootbloom&cardName=Springleaf%20Parade&orderBy=-updatedAt",
+              "kind": "community"
             }
           ],
           "cut": "Sandstorm Salvager",
@@ -1860,6 +2013,11 @@
             {
               "label": "Moxfield: 2 of 20 recent Bracket 2-3 Hazel lists",
               "url": "https://moxfield.com/decks/public?q=Hazel",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 44 Hazel decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Hazel%20of%20the%20Rootbloom&cardName=Mutable%20Explorer&orderBy=-updatedAt",
               "kind": "community"
             }
           ],

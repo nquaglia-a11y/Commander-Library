@@ -1,5 +1,5 @@
-import { getCards, imageFor } from './scryfall.js?v=202611021841';
-import { deckFromText } from './archidekt.js?v=202611021841';
+import { getCards, imageFor } from './scryfall.js?v=202612152124';
+import { deckFromText } from './archidekt.js?v=202612152124';
 
 const app = document.getElementById('app');
 const preview = document.getElementById('preview');
@@ -173,10 +173,10 @@ function renderDecklist(el, cards, info) {
 }
 
 const community = p => (p.sources || []).filter(x => x.kind !== 'analysis').length;
-const communityBadge = p => {
+const communityBadge = (p, cmd = 'this commander') => {
   const n = community(p);
   return n ? `<span class="tag ${n >= 3 ? 'good' : ''}" title="How many community sources include this card">In ${n} source${n > 1 ? 's' : ''}</span>`
-    : `<span class="tag" title="Found by searching the set; no Hashaton list uses it yet">Claude's pick</span>`;
+    : `<span class="tag" title="Found by searching the set; no ${esc(cmd)} list uses it yet">Claude's pick</span>`;
 };
 const STATUS = { want: 'Want it', added: 'Got it / added', pass: 'Pass' };
 const STATUS_SHORT = { want: '♥ Want', added: '✓ Got', pass: '✕ Pass' };
@@ -208,6 +208,7 @@ function renderUpgrades(el, deckId, upgrades, info, deck) {
     return;
   }
   const inDeck = new Set(deck.cards.filter(c => c.board !== 'maybe').map(c => c.name));
+  const cmd = (deck.commanders?.[0] || 'this commander').split(',')[0];
   const inMaybe = new Set(deck.cards.filter(c => c.board === 'maybe').map(c => c.name));
   const openKey = `open-sets-${deckId}`;
   const openSets = JSON.parse(localStorage.getItem(openKey) || '{}');
@@ -238,7 +239,7 @@ function renderUpgrades(el, deckId, upgrades, info, deck) {
           return `<div class="pick ${st[p.name] ? 'decided-' + st[p.name] : ''}">
             <button class="pick-img" data-detail="${esc(p.name)}" title="Show why"><img loading="lazy" src="${esc(img)}" alt="${esc(p.name)}"></button>
             <div class="pick-tags">${p.tier === 'strong' ? '<span class="tag hot">Strong</span>' : '<span class="tag">Maybe</span>'}
-              ${p.edhrec ? `<span class="tag good" title="Share of Bracket 2 / Bracket 3 Hashaton decks on EDHREC">${[p.edhrec.b2 != null ? 'B2 ' + p.edhrec.b2 + '%' : '', p.edhrec.b3 != null ? 'B3 ' + p.edhrec.b3 + '%' : ''].filter(Boolean).join(' · ') || 'Average deck'}</span>` : p.mox ? `<span class="tag ${p.mox.n === p.mox.of ? 'good' : ''}" title="How many of the top ${p.mox.of} most-liked Moxfield decks run this card">${p.mox.n}/${p.mox.of} top decks</span>` : communityBadge(p)} ${i?.price ? `<span class="tag">$${esc(i.price)}</span>` : ''} ${owned ? '<span class="tag">in deck</span>' : ''} ${inMaybe.has(p.name) ? '<span class="tag">in maybeboard</span>' : ''}</div>
+              ${p.edhrec ? `<span class="tag good" title="Share of Bracket 2 / Bracket 3 ${esc(cmd)} decks on EDHREC">${[p.edhrec.b2 != null ? 'B2 ' + p.edhrec.b2 + '%' : '', p.edhrec.b3 != null ? 'B3 ' + p.edhrec.b3 + '%' : ''].filter(Boolean).join(' · ') || 'Average deck'}</span>` : p.mox ? `<span class="tag ${p.mox.n === p.mox.of ? 'good' : ''}" title="How many of the top ${p.mox.of} most-liked Moxfield decks run this card">${p.mox.n}/${p.mox.of} top decks</span>` : communityBadge(p, cmd)} ${i?.price ? `<span class="tag">$${esc(i.price)}</span>` : ''} ${owned ? '<span class="tag">in deck</span>' : ''} ${inMaybe.has(p.name) ? '<span class="tag">in maybeboard</span>' : ''}</div>
             <div class="status compact">${Object.entries(STATUS_SHORT).map(([k, v]) => `<button data-card="${esc(p.name)}" data-s="${k}" class="${st[p.name] === k ? 'on' : ''}" title="${esc(STATUS[k])}">${v}</button>`).join('')}</div>
           </div>`;
         }).join('')}</div>` : '<p class="muted">Nothing in this view for this set.</p>'}

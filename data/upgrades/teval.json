@@ -1,19 +1,19 @@
 {
   "deck": "teval",
-  "researchedAt": "2026-11-01",
-  "method": "Every non-reprint card from Lorwyn Eclipsed through Reality Fracture (and their Commander decks) was checked against the 20 most recently updated Bracket 2-3 Teval decks on Moxfield and EDHREC's Teval pages, then filtered for milling, lands from the graveyard and cards leaving the graveyard. Game Changers excluded.",
+  "researchedAt": "2026-12-15",
+  "method": "Every non-reprint card from Lorwyn Eclipsed through Reality Fracture (and their Commander decks) was checked against the 20 most recently updated Bracket 2-3 Teval decks on Moxfield and EDHREC's Teval pages, then filtered for milling, lands from the graveyard and cards leaving the graveyard. Game Changers excluded. Refreshed 2026-12-15 for Star Trek, Star Trek Commander and Mystery Booster Commander Edition: every new card was screened against the deck, then cross-checked against EDHREC's new-cards lists (commander page and main theme page) and the number of Archidekt decks for this commander that run it. Game Changers list as updated on 2026-12-14. Every pick from earlier sets now also shows how many Archidekt decks for this commander run it (Archidekt deck counts checked 2026-12-15).",
   "rules": [
     "Bracket 2-3",
     "No Game Changers"
   ],
-  "summary": "Teval makes a Zombie whenever cards leave your graveyard. Mole Man (play lands from the graveyard) is the standout and is in about half of recent lists. The badge on each card counts the sources that include it; \"Claude's pick\" means no list runs it yet.",
+  "summary": "Star Trek update: Vash draws off cards leaving your graveyard and Sela doubles Teval's token trigger. Teval makes a Zombie whenever cards leave your graveyard. Mole Man (play lands from the graveyard) is the standout and is in about half of recent lists. The badge on each card counts the sources that include it; \"Claude's pick\" means no list runs it yet.",
   "sets": [
     {
       "code": "edhrec",
       "name": "EDHREC Recommendations",
       "released": "All sets",
       "kind": "edhrec",
-      "note": "Cards Teval players commonly run in Bracket 2 and 3 that aren't in your deck, from EDHREC's bracket pages and average decks. Game Changers removed (Crop Rotation, Cyclonic Rift, Gifts Ungiven, Fierce Guardianship, Demonic Tutor, Rhystic Study, Field of the Dead, Glacial Chasm). Sorted by how often they're played.",
+      "note": "Cards Teval players commonly run in Bracket 2 and 3 that aren't in your deck, from EDHREC's bracket pages and average decks. Game Changers removed (Crop Rotation, Cyclonic Rift, Gifts Ungiven, Fierce Guardianship, Demonic Tutor, Rhystic Study, Field of the Dead, Glacial Chasm, and Entomb since it became a Game Changer on December 14, 2026). Sorted by how often they're played.",
       "picks": [
         {
           "name": "Skull Prophet",
@@ -1800,29 +1800,6 @@
           "group": "Instant"
         },
         {
-          "name": "Entomb",
-          "tier": "consider",
-          "why": "Played in 6% of Bracket 2 Teval decks, 21% of Bracket 3 decks.",
-          "sources": [
-            {
-              "label": "EDHREC Teval, Bracket 2",
-              "url": "https://edhrec.com/commanders/teval-the-balanced-scale/core",
-              "kind": "community"
-            },
-            {
-              "label": "EDHREC Teval, Bracket 3",
-              "url": "https://edhrec.com/commanders/teval-the-balanced-scale/upgraded",
-              "kind": "community"
-            }
-          ],
-          "edhrec": {
-            "b2": 6,
-            "b3": 21,
-            "avg": "00"
-          },
-          "group": "Instant"
-        },
-        {
           "name": "Tortured Existence",
           "tier": "consider",
           "why": "Played in 21% of Bracket 2 Teval decks, in the Bracket 3 average deck.",
@@ -2283,6 +2260,167 @@
       ]
     },
     {
+      "code": "trk",
+      "name": "Star Trek",
+      "released": "2026-11-13",
+      "note": "Star Trek and the four Star Trek Commander decks, released November 13, 2026. Every new card was checked against this deck's plan, EDHREC's new-cards lists for the commander and its main theme, and how many Archidekt decks for this commander run it.",
+      "picks": [
+        {
+          "name": "Vash, Freelance Archaeologist",
+          "tier": "strong",
+          "why": "Surveils 1 each upkeep and draws a card the first time each turn a card leaves your graveyard, which Teval does every attack. The most-played new card in Teval decks.",
+          "cut": "Disciple of Bolas",
+          "cutWhy": "one-shot draw that costs a creature",
+          "sources": [
+            {
+              "label": "EDHREC Teval: 187 of 5743 decks since release (3.3%)",
+              "url": "https://edhrec.com/commanders/teval-the-balanced-scale",
+              "kind": "community"
+            },
+            {
+              "label": "EDHREC Teval Self-Mill theme: 21 of 481 decks",
+              "url": "https://edhrec.com/commanders/teval-the-balanced-scale/self-mill",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 141 Teval decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Teval%2C%20the%20Balanced%20Scale&cardName=Vash%2C%20Freelance%20Archaeologist&orderBy=-updatedAt",
+              "kind": "community"
+            }
+          ]
+        },
+        {
+          "name": "Sela, Tal Shiar Paradox",
+          "tier": "strong",
+          "why": "Makes a tapped 2/2 whenever cards leave your graveyard, which doubles Teval's Zombie trigger. When she attacks she can exile a card from a graveyard (yours, for another trigger).",
+          "cut": "Jarad, Golgari Lich Lord",
+          "cutWhy": "a slow finisher",
+          "sources": [
+            {
+              "label": "Archidekt: 29 Teval decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Teval%2C%20the%20Balanced%20Scale&cardName=Sela%2C%20Tal%20Shiar%20Paradox&orderBy=-updatedAt",
+              "kind": "community"
+            }
+          ]
+        },
+        {
+          "name": "The Unicomplex",
+          "tier": "consider",
+          "why": "A Swamp that enters untapped once you have two other lands. Its mode puts a creature card from your graveyard on top of your library, which is also a card leaving your graveyard for Teval.",
+          "cut": "Swamp",
+          "cutWhy": "a basic with no upside",
+          "sources": [
+            {
+              "label": "EDHREC Teval: 121 of 5743 decks since release (2.1%)",
+              "url": "https://edhrec.com/commanders/teval-the-balanced-scale",
+              "kind": "community"
+            },
+            {
+              "label": "EDHREC Teval Self-Mill theme: 19 of 481 decks",
+              "url": "https://edhrec.com/commanders/teval-the-balanced-scale/self-mill",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 74 Teval decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Teval%2C%20the%20Balanced%20Scale&cardName=The%20Unicomplex&orderBy=-updatedAt",
+              "kind": "community"
+            }
+          ]
+        },
+        {
+          "name": "Nog, Ambitious Cadet",
+          "tier": "consider",
+          "why": "Two mana. After {1} and then {3} he becomes an Officer that lets you play lands from your graveyard and play an extra land each turn. Every land played from the graveyard is a Teval trigger.",
+          "cut": "Pull from the Grave",
+          "cutWhy": "one-shot recursion",
+          "sources": [
+            {
+              "label": "EDHREC Teval: 68 of 5065 decks since release (1.3%)",
+              "url": "https://edhrec.com/commanders/teval-the-balanced-scale",
+              "kind": "community"
+            },
+            {
+              "label": "EDHREC Teval Self-Mill theme: 7 of 449 decks",
+              "url": "https://edhrec.com/commanders/teval-the-balanced-scale/self-mill",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 53 Teval decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Teval%2C%20the%20Balanced%20Scale&cardName=Nog%2C%20Ambitious%20Cadet&orderBy=-updatedAt",
+              "kind": "community"
+            }
+          ]
+        },
+        {
+          "name": "Warp Speed",
+          "tier": "consider",
+          "why": "Your lands enter untapped (including the ones Teval returns when attacking), it finds a basic land, and late game it cashes in for two cards.",
+          "cut": "Farseek",
+          "cutWhy": "plain ramp",
+          "sources": [
+            {
+              "label": "EDHREC Teval: 75 of 4977 decks since release (1.5%)",
+              "url": "https://edhrec.com/commanders/teval-the-balanced-scale",
+              "kind": "community"
+            },
+            {
+              "label": "EDHREC Teval Self-Mill theme: 9 of 445 decks",
+              "url": "https://edhrec.com/commanders/teval-the-balanced-scale/self-mill",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 50 Teval decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Teval%2C%20the%20Balanced%20Scale&cardName=Warp%20Speed&orderBy=-updatedAt",
+              "kind": "community"
+            }
+          ]
+        },
+        {
+          "name": "Temporal Anomaly",
+          "tier": "consider",
+          "why": "Colorless land that later mills four, puts a permanent into your hand and leaves a New Planet land token.",
+          "cut": "Ghost Quarter",
+          "cutWhy": "rarely used",
+          "sources": [
+            {
+              "label": "EDHREC Teval Self-Mill theme: 8 of 433 decks",
+              "url": "https://edhrec.com/commanders/teval-the-balanced-scale/self-mill",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 33 Teval decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Teval%2C%20the%20Balanced%20Scale&cardName=Temporal%20Anomaly&orderBy=-updatedAt",
+              "kind": "community"
+            }
+          ]
+        },
+        {
+          "name": "Blastoneuron",
+          "tier": "consider",
+          "why": "A flier that drains each opponent for 1 whenever cards leave your graveyard, and on entering brings back a small creature from your graveyard for a turn.",
+          "cut": "Gravecrawler",
+          "cutWhy": "a 2/1 that does little",
+          "sources": [
+            {
+              "label": "Archidekt: 22 Teval decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Teval%2C%20the%20Balanced%20Scale&cardName=Blastoneuron&orderBy=-updatedAt",
+              "kind": "community"
+            }
+          ]
+        }
+      ],
+      "skipped": [
+        {
+          "name": "Genesis Device",
+          "reason": "Ramp in 43 Archidekt Teval decks, but the land-swap ability is slow. Warp Speed does more for Teval."
+        },
+        {
+          "name": "Hologram Stalker",
+          "reason": "Six mana for a once-per-turn 3/3. 9 Archidekt Teval decks."
+        }
+      ]
+    },
+    {
       "code": "fra",
       "name": "Reality Fracture",
       "released": "2026-10-02",
@@ -2295,6 +2433,11 @@
             {
               "label": "Moxfield: 4 of 20 recent Bracket 2-3 Teval lists",
               "url": "https://moxfield.com/decks/public?q=Teval",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 738 Teval decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Teval%2C%20the%20Balanced%20Scale&cardName=Liliana%20the%20Repentant&orderBy=-updatedAt",
               "kind": "community"
             }
           ],
@@ -2310,6 +2453,11 @@
               "label": "Moxfield: 4 of 20 recent Bracket 2-3 Teval lists",
               "url": "https://moxfield.com/decks/public?q=Teval",
               "kind": "community"
+            },
+            {
+              "label": "Archidekt: 250 Teval decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Teval%2C%20the%20Balanced%20Scale&cardName=Carnivorous%20Cultivator%20//%20Enroot&orderBy=-updatedAt",
+              "kind": "community"
             }
           ],
           "cut": "Back to Nature",
@@ -2323,6 +2471,11 @@
             {
               "label": "Moxfield: 2 of 20 recent Bracket 2-3 Teval lists",
               "url": "https://moxfield.com/decks/public?q=Teval",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 189 Teval decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Teval%2C%20the%20Balanced%20Scale&cardName=Primal%20Witchstalker&orderBy=-updatedAt",
               "kind": "community"
             }
           ],
@@ -2349,6 +2502,11 @@
             {
               "label": "Moxfield: 9 of 20 recent Bracket 2-3 Teval lists",
               "url": "https://moxfield.com/decks/public?q=Teval",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 769 Teval decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Teval%2C%20the%20Balanced%20Scale&cardName=Mole%20Man%2C%20Moloid%20Master&orderBy=-updatedAt",
               "kind": "community"
             }
           ],
@@ -2381,6 +2539,11 @@
               "label": "Moxfield: 5 of 20 recent Bracket 2-3 Teval lists",
               "url": "https://moxfield.com/decks/public?q=Teval",
               "kind": "community"
+            },
+            {
+              "label": "Archidekt: 879 Teval decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Teval%2C%20the%20Balanced%20Scale&cardName=Cauldron%20of%20Essence&orderBy=-updatedAt",
+              "kind": "community"
             }
           ],
           "cut": "Elixir of Immortality",
@@ -2394,6 +2557,11 @@
             {
               "label": "Moxfield: 4 of 20 recent Bracket 2-3 Teval lists",
               "url": "https://moxfield.com/decks/public?q=Teval",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 195 Teval decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Teval%2C%20the%20Balanced%20Scale&cardName=Emeritus%20of%20Abundance%20//%20Regrowth&orderBy=-updatedAt",
               "kind": "community"
             }
           ],
@@ -2409,6 +2577,11 @@
               "label": "Moxfield: 3 of 20 recent Bracket 2-3 Teval lists",
               "url": "https://moxfield.com/decks/public?q=Teval",
               "kind": "community"
+            },
+            {
+              "label": "Archidekt: 580 Teval decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Teval%2C%20the%20Balanced%20Scale&cardName=Grave%20Researcher%20//%20Reanimate&orderBy=-updatedAt",
+              "kind": "community"
             }
           ],
           "cut": "Dread Return",
@@ -2423,8 +2596,15 @@
               "label": "Moxfield: 5 of 20 recent Bracket 2-3 Teval lists",
               "url": "https://moxfield.com/decks/public?q=Teval",
               "kind": "community"
+            },
+            {
+              "label": "Archidekt: 169 Teval decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Teval%2C%20the%20Balanced%20Scale&cardName=Turbulent%20Wilderness&orderBy=-updatedAt",
+              "kind": "community"
             }
-          ]
+          ],
+          "cut": "Island",
+          "cutWhy": "a basic with no upside"
         }
       ]
     },
@@ -2442,8 +2622,15 @@
               "label": "Moxfield: 7 of 20 recent Bracket 2-3 Teval lists",
               "url": "https://moxfield.com/decks/public?q=Teval",
               "kind": "community"
+            },
+            {
+              "label": "Archidekt: 170 Teval decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Teval%2C%20the%20Balanced%20Scale&cardName=Sodden%20Verdure&orderBy=-updatedAt",
+              "kind": "community"
             }
-          ]
+          ],
+          "cut": "Forest",
+          "cutWhy": "a basic with no upside"
         }
       ]
     }

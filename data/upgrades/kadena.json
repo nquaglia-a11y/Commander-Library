@@ -1,12 +1,12 @@
 {
   "deck": "kadena",
-  "researchedAt": "2026-11-01",
-  "method": "Every non-reprint card from Lorwyn Eclipsed through Reality Fracture (and their Commander decks) was checked against the 20 most recently updated Bracket 2-3 Kadena decks on Moxfield and EDHREC's Kadena pages, then filtered for face-down creatures (morph, disguise, manifest, cloak). Game Changers excluded.",
+  "researchedAt": "2026-12-15",
+  "method": "Every non-reprint card from Lorwyn Eclipsed through Reality Fracture (and their Commander decks) was checked against the 20 most recently updated Bracket 2-3 Kadena decks on Moxfield and EDHREC's Kadena pages, then filtered for face-down creatures (morph, disguise, manifest, cloak). Game Changers excluded. Refreshed 2026-12-15 for Star Trek, Star Trek Commander and Mystery Booster Commander Edition: every new card was screened against the deck, then cross-checked against EDHREC's new-cards lists (commander page and main theme page) and the number of Archidekt decks for this commander that run it. Game Changers list as updated on 2026-12-14. Every pick from earlier sets now also shows how many Archidekt decks for this commander run it (Archidekt deck counts checked 2026-12-15).",
   "rules": [
     "Bracket 2-3",
     "No Game Changers"
   ],
-  "summary": "Kadena draws a card for every face-down creature, but the new sets printed almost nothing face-down, so the new-set list is short: a creature tutor, a mana dork and a land. The EDHREC section is where most of the value is. The badge on each card counts the sources that include it; \"Claude's pick\" means no list runs it yet.",
+  "summary": "Mystery Booster update: Sash and Waistcoat, Unmen makes face-down attackers unblockable and manifests for Kadena draws. In 75 Archidekt Kadena decks already. Kadena draws a card for every face-down creature, but the new sets printed almost nothing face-down, so the new-set list is short: a creature tutor, a mana dork and a land. The EDHREC section is where most of the value is. The badge on each card counts the sources that include it; \"Claude's pick\" means no list runs it yet.",
   "sets": [
     {
       "code": "edhrec",
@@ -2010,6 +2010,71 @@
       ]
     },
     {
+      "code": "trk",
+      "name": "Star Trek",
+      "released": "2026-11-13",
+      "note": "Star Trek and the four Star Trek Commander decks, released November 13, 2026. Every new card was checked against this deck's plan, EDHREC's new-cards lists for the commander and its main theme, and how many Archidekt decks for this commander run it.",
+      "picks": [
+        {
+          "name": "Final Frontier",
+          "tier": "consider",
+          "why": "Ramp for three that you can flash back for {1}{G} by returning a creature to your hand. Return a face-down creature and cast it face down again for another Kadena draw.",
+          "cut": "Cultivate",
+          "cutWhy": "similar ramp without the flashback",
+          "sources": [
+            {
+              "label": "EDHREC Kadena: 7 of 832 decks since release (0.8%)",
+              "url": "https://edhrec.com/commanders/kadena-slinking-sorcerer",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 4 Kadena decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Kadena%2C%20Slinking%20Sorcerer&cardName=Final%20Frontier&orderBy=-updatedAt",
+              "kind": "community"
+            }
+          ]
+        }
+      ],
+      "skipped": [
+        {
+          "name": "Test of Priorities",
+          "reason": "Its blink mode returns a face-down creature face up. 1 Archidekt Kadena deck."
+        }
+      ]
+    },
+    {
+      "code": "mbc",
+      "name": "Mystery Booster Commander",
+      "released": "2026-11-13",
+      "note": "Mystery Booster Commander Edition, released November 13, 2026 (its new cards are Commander-legal). Same checks as Star Trek.",
+      "picks": [
+        {
+          "name": "Sash and Waistcoat, Unmen",
+          "tier": "strong",
+          "why": "Two mana: your face-down creatures can't be blocked when attacking, and {3} manifests the top card of your library (a face-down creature, so Kadena draws). The most-played new card in Kadena decks by far.",
+          "cut": "Thousand Winds",
+          "cutWhy": "an expensive morph",
+          "sources": [
+            {
+              "label": "EDHREC Kadena: 315 of 2010 decks since release (15.7%)",
+              "url": "https://edhrec.com/commanders/kadena-slinking-sorcerer",
+              "kind": "community"
+            },
+            {
+              "label": "EDHREC Kadena Morph theme: 33 of 263 decks",
+              "url": "https://edhrec.com/commanders/kadena-slinking-sorcerer/morph",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 75 Kadena decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Kadena%2C%20Slinking%20Sorcerer&cardName=Sash%20and%20Waistcoat%2C%20Unmen&orderBy=-updatedAt",
+              "kind": "community"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "code": "sos",
       "name": "Secrets of Strixhaven",
       "released": "2026-04",
@@ -2022,6 +2087,11 @@
             {
               "label": "Moxfield: 1 of 20 recent Bracket 2-3 Kadena lists",
               "url": "https://moxfield.com/decks/public?q=Kadena",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 1 Kadena decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Kadena%2C%20Slinking%20Sorcerer&cardName=Dina%27s%20Guidance&orderBy=-updatedAt",
               "kind": "community"
             }
           ],
@@ -2044,6 +2114,11 @@
               "label": "Moxfield: 1 of 20 recent Bracket 2-3 Kadena lists",
               "url": "https://moxfield.com/decks/public?q=Kadena",
               "kind": "community"
+            },
+            {
+              "label": "Archidekt: 1 Kadena decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Kadena%2C%20Slinking%20Sorcerer&cardName=Frog%20Butler&orderBy=-updatedAt",
+              "kind": "community"
             }
           ],
           "cut": "Wilderness Reclamation",
@@ -2065,6 +2140,11 @@
               "label": "Moxfield: 2 of 20 recent Bracket 2-3 Kadena lists",
               "url": "https://moxfield.com/decks/public?q=Kadena",
               "kind": "community"
+            },
+            {
+              "label": "Archidekt: 1 Kadena decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Kadena%2C%20Slinking%20Sorcerer&cardName=Formidable%20Speaker&orderBy=-updatedAt",
+              "kind": "community"
             }
           ],
           "cut": "Teferi's Ageless Insight",
@@ -2079,8 +2159,15 @@
               "label": "Moxfield: 2 of 20 recent Bracket 2-3 Kadena lists",
               "url": "https://moxfield.com/decks/public?q=Kadena",
               "kind": "community"
+            },
+            {
+              "label": "Archidekt: 42 Kadena decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Kadena%2C%20Slinking%20Sorcerer&cardName=Sodden%20Verdure&orderBy=-updatedAt",
+              "kind": "community"
             }
-          ]
+          ],
+          "cut": "Evolving Wilds",
+          "cutWhy": "a slow tapped fetch"
         }
       ]
     }
