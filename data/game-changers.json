@@ -1,6 +1,6 @@
 {
   "source": "https://edhrec.com/top/game-changers",
-  "checkedAt": "2026-10-31",
+  "checkedAt": "2026-12-15",
   "note": "The app also trusts Scryfall's game_changer flag, so new additions are caught automatically.",
   "cards": [
     "Rhystic Study",
@@ -33,7 +33,6 @@
     "Necropotence",
     "Imperial Seal",
     "Opposition Agent",
-    "Consecrated Sphinx",
     "Grim Monolith",
     "Lion's Eye Diamond",
     "Drannith Magistrate",
@@ -52,9 +51,17 @@
     "Mishra's Workshop",
     "Braids, Cabal Minion",
     "The Tabernacle at Pendrell Vale",
-    "Biorhythm",
-    "Coalition Victory",
-    "Panoptic Mirror",
-    "Humility"
-  ]
+    "Humility",
+    "Entomb",
+    "Demonic Consultation",
+    "Tainted Pact",
+    "Displacer Kitten",
+    "Mana Drain",
+    "Mox Opal",
+    "Mox Amber",
+    "Gemstone Caverns",
+    "Griselbrand",
+    "Sylvan Primordial"
+  ],
+  "update": "Commander Brackets update of 2026-12-14: https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026"
 }

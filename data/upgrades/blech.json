@@ -1,12 +1,12 @@
 {
   "deck": "blech",
-  "researchedAt": "2026-11-01",
-  "method": "Every non-reprint card from Lorwyn Eclipsed through Reality Fracture (and their Commander decks) was checked against the 20 most recently updated Bracket 2-3 Blech decks on Moxfield and EDHREC's Blech pages, then filtered for lifegain and Pests, Bats, Insects, Snakes and Spiders. Game Changers excluded.",
+  "researchedAt": "2026-12-15",
+  "method": "Every non-reprint card from Lorwyn Eclipsed through Reality Fracture (and their Commander decks) was checked against the 20 most recently updated Bracket 2-3 Blech decks on Moxfield and EDHREC's Blech pages, then filtered for lifegain and Pests, Bats, Insects, Snakes and Spiders. Game Changers excluded. Refreshed 2026-12-15 for Star Trek, Star Trek Commander and Mystery Booster Commander Edition: every new card was screened against the deck, then cross-checked against EDHREC's new-cards lists (commander page and main theme page) and the number of Archidekt decks for this commander that run it. Game Changers list as updated on 2026-12-14. Every pick from earlier sets now also shows how many Archidekt decks for this commander run it (Archidekt deck counts checked 2026-12-15).",
   "rules": [
     "Bracket 2-3",
     "No Game Changers"
   ],
-  "summary": "Secrets of Strixhaven was built around Blech's Pests, and recent Blech lists are full of them. Teacher's Pest, Pest Mascot and Shopkeeper's Bane are in most lists. The badge on each card counts the sources that include it; \"Claude's pick\" means no list runs it yet.",
+  "summary": "Star Trek update: Dr. Joseph M'Benga doubles every Blech counter and is in 44 Archidekt Blech decks already. Secrets of Strixhaven was built around Blech's Pests, and recent Blech lists are full of them. Teacher's Pest, Pest Mascot and Shopkeeper's Bane are in most lists. The badge on each card counts the sources that include it; \"Claude's pick\" means no list runs it yet.",
   "sets": [
     {
       "code": "edhrec",
@@ -1377,7 +1377,9 @@
             "b3": 25,
             "avg": "00"
           },
-          "group": "Land"
+          "group": "Land",
+          "cut": "Twilight Mire",
+          "cutWhy": "a filter land that needs other mana to work"
         },
         {
           "name": "Titan's Grave",
@@ -2042,6 +2044,115 @@
       ]
     },
     {
+      "code": "trk",
+      "name": "Star Trek",
+      "released": "2026-11-13",
+      "note": "Star Trek and the four Star Trek Commander decks, released November 13, 2026. Every new card was checked against this deck's plan, EDHREC's new-cards lists for the commander and its main theme, and how many Archidekt decks for this commander run it.",
+      "picks": [
+        {
+          "name": "Dr. Joseph M'Benga",
+          "tier": "strong",
+          "why": "Doubles every counter you put on your creatures, so each Blech lifegain trigger puts two +1/+1 counters on every Pest, Bat, Insect, Snake and Spider. Your creatures with counters also get hexproof.",
+          "cut": "Hagra Constrictor",
+          "cutWhy": "a small attack buff; doubling counters does far more",
+          "sources": [
+            {
+              "label": "EDHREC Blech: 56 of 2958 decks since release (1.9%)",
+              "url": "https://edhrec.com/commanders/blech-loafing-pest",
+              "kind": "community"
+            },
+            {
+              "label": "EDHREC Blech Lifegain theme: 6 of 361 decks",
+              "url": "https://edhrec.com/commanders/blech-loafing-pest/lifegain",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 44 Blech decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Blech%2C%20Loafing%20Pest&cardName=Dr.%20Joseph%20M%27Benga&orderBy=-updatedAt",
+              "kind": "community"
+            }
+          ]
+        },
+        {
+          "name": "Sickbay",
+          "tier": "consider",
+          "why": "Gain 1 life whenever a creature enters (each Pest and token triggers Blech), then each combat put counters on a creature equal to one plus the life you gained this turn.",
+          "cut": "Comforting Counsel",
+          "cutWhy": "a slower lifegain payoff",
+          "sources": [
+            {
+              "label": "EDHREC Blech: 59 of 2491 decks since release (2.4%)",
+              "url": "https://edhrec.com/commanders/blech-loafing-pest",
+              "kind": "community"
+            },
+            {
+              "label": "EDHREC Blech Lifegain theme: 8 of 299 decks",
+              "url": "https://edhrec.com/commanders/blech-loafing-pest/lifegain",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 37 Blech decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Blech%2C%20Loafing%20Pest&cardName=Sickbay&orderBy=-updatedAt",
+              "kind": "community"
+            }
+          ]
+        },
+        {
+          "name": "Species 8472",
+          "tier": "consider",
+          "why": "A 7/5 Insect for six that gains life equal to your differently named lands when it enters. That is a Blech trigger, and the Insect itself grows from every later one.",
+          "cut": "Persistent Constrictor",
+          "cutWhy": "a Snake that does little with Blech",
+          "sources": [
+            {
+              "label": "EDHREC Blech: 23 of 2533 decks since release (0.9%)",
+              "url": "https://edhrec.com/commanders/blech-loafing-pest",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 17 Blech decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Blech%2C%20Loafing%20Pest&cardName=Species%208472&orderBy=-updatedAt",
+              "kind": "community"
+            }
+          ]
+        },
+        {
+          "name": "Ferenginar",
+          "tier": "consider",
+          "why": "A Golgari tapland that gains 1 life when it enters, which is a Blech trigger. Already in 88 Archidekt Blech decks.",
+          "cut": "High Market",
+          "cutWhy": "a utility land you rarely use",
+          "sources": [
+            {
+              "label": "EDHREC Blech: 173 of 2958 decks since release (5.8%)",
+              "url": "https://edhrec.com/commanders/blech-loafing-pest",
+              "kind": "community"
+            },
+            {
+              "label": "EDHREC Blech Lifegain theme: 31 of 361 decks",
+              "url": "https://edhrec.com/commanders/blech-loafing-pest/lifegain",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 88 Blech decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Blech%2C%20Loafing%20Pest&cardName=Ferenginar&orderBy=-updatedAt",
+              "kind": "community"
+            }
+          ]
+        }
+      ],
+      "skipped": [
+        {
+          "name": "Holo-Engineer",
+          "reason": "Turns every token you make into a 3/3 Illusion, so your Pests stop being Pests."
+        },
+        {
+          "name": "Neelix, Moral Support",
+          "reason": "Only grows itself, not your tribe. 1 Archidekt Blech deck."
+        }
+      ]
+    },
+    {
       "code": "msh",
       "name": "Marvel Super Heroes",
       "released": "2026-06",
@@ -2054,6 +2165,11 @@
             {
               "label": "Moxfield: 5 of 20 recent Bracket 2-3 Blech lists",
               "url": "https://moxfield.com/decks/public?q=Blech",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 271 Blech decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Blech%2C%20Loafing%20Pest&cardName=Bushmaster%2C%20Coiled%20Henchman&orderBy=-updatedAt",
               "kind": "community"
             }
           ],
@@ -2069,8 +2185,15 @@
               "label": "Moxfield: 7 of 20 recent Bracket 2-3 Blech lists",
               "url": "https://moxfield.com/decks/public?q=Blech",
               "kind": "community"
+            },
+            {
+              "label": "Archidekt: 213 Blech decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Blech%2C%20Loafing%20Pest&cardName=Subterranean%20Cavern&orderBy=-updatedAt",
+              "kind": "community"
             }
-          ]
+          ],
+          "cut": "Tainted Wood",
+          "cutWhy": "only makes colored mana with a Swamp, and you run one"
         }
       ]
     },
@@ -2103,6 +2226,11 @@
               "label": "Moxfield #2: The 5 WEIRDEST Tribes 🦇🕷️🐍 | 100€ Blech [Video Guide] (107 likes)",
               "url": "https://moxfield.com/decks/Codu-eg9mkeJIr8y05UaDw",
               "kind": "community"
+            },
+            {
+              "label": "Archidekt: 966 Blech decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Blech%2C%20Loafing%20Pest&cardName=Teacher%27s%20Pest&orderBy=-updatedAt",
+              "kind": "community"
             }
           ],
           "cut": "Wurm's Tooth",
@@ -2132,6 +2260,11 @@
               "label": "Moxfield #2: The 5 WEIRDEST Tribes 🦇🕷️🐍 | 100€ Blech [Video Guide] (107 likes)",
               "url": "https://moxfield.com/decks/Codu-eg9mkeJIr8y05UaDw",
               "kind": "community"
+            },
+            {
+              "label": "Archidekt: 816 Blech decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Blech%2C%20Loafing%20Pest&cardName=Pest%20Mascot&orderBy=-updatedAt",
+              "kind": "community"
             }
           ],
           "cut": "Tablet of the Guilds",
@@ -2150,6 +2283,11 @@
             {
               "label": "Moxfield: 13 of 20 recent Bracket 2-3 Blech lists",
               "url": "https://moxfield.com/decks/public?q=Blech",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 663 Blech decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Blech%2C%20Loafing%20Pest&cardName=Shopkeeper%27s%20Bane&orderBy=-updatedAt",
               "kind": "community"
             }
           ],
@@ -2175,6 +2313,11 @@
               "label": "Moxfield: 11 of 20 recent Bracket 2-3 Blech lists",
               "url": "https://moxfield.com/decks/public?q=Blech",
               "kind": "community"
+            },
+            {
+              "label": "Archidekt: 609 Blech decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Blech%2C%20Loafing%20Pest&cardName=Witherbloom%20Charm&orderBy=-updatedAt",
+              "kind": "community"
             }
           ],
           "cut": "Golgari Charm",
@@ -2198,6 +2341,11 @@
             {
               "label": "Moxfield: 10 of 20 recent Bracket 2-3 Blech lists",
               "url": "https://moxfield.com/decks/public?q=Blech",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 567 Blech decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Blech%2C%20Loafing%20Pest&cardName=Gorma%2C%20the%20Gullet&orderBy=-updatedAt",
               "kind": "community"
             }
           ],
@@ -2223,6 +2371,11 @@
               "label": "Moxfield: 9 of 20 recent Bracket 2-3 Blech lists",
               "url": "https://moxfield.com/decks/public?q=Blech",
               "kind": "community"
+            },
+            {
+              "label": "Archidekt: 422 Blech decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Blech%2C%20Loafing%20Pest&cardName=Send%20in%20the%20Pest&orderBy=-updatedAt",
+              "kind": "community"
             }
           ],
           "cut": "Rabid Attack",
@@ -2247,6 +2400,11 @@
               "label": "Moxfield: 8 of 20 recent Bracket 2-3 Blech lists",
               "url": "https://moxfield.com/decks/public?q=Blech",
               "kind": "community"
+            },
+            {
+              "label": "Archidekt: 522 Blech decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Blech%2C%20Loafing%20Pest&cardName=Essenceknit%20Scholar&orderBy=-updatedAt",
+              "kind": "community"
             }
           ],
           "cut": "Meltstrider Eulogist",
@@ -2270,6 +2428,11 @@
             {
               "label": "Moxfield: 5 of 20 recent Bracket 2-3 Blech lists",
               "url": "https://moxfield.com/decks/public?q=Blech",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 493 Blech decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Blech%2C%20Loafing%20Pest&cardName=Professor%20Dellian%20Fel&orderBy=-updatedAt",
               "kind": "community"
             }
           ],
@@ -2297,8 +2460,15 @@
               "label": "Moxfield: 5 of 20 recent Bracket 2-3 Blech lists",
               "url": "https://moxfield.com/decks/public?q=Blech",
               "kind": "community"
+            },
+            {
+              "label": "Archidekt: 282 Blech decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Blech%2C%20Loafing%20Pest&cardName=Illegitimate%20Business&orderBy=-updatedAt",
+              "kind": "community"
             }
-          ]
+          ],
+          "cut": "Twilight Mire",
+          "cutWhy": "a filter land that needs other mana to work"
         }
       ]
     }

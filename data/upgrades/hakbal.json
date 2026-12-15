@@ -1,12 +1,12 @@
 {
   "deck": "hakbal",
-  "researchedAt": "2026-11-01",
-  "method": "Every non-reprint card from Lorwyn Eclipsed through Reality Fracture (and their Commander decks) was checked against the 20 most recently updated Bracket 2-3 Hakbal decks on Moxfield and EDHREC's Hakbal pages, then filtered for Merfolk and explore. Game Changers excluded.",
+  "researchedAt": "2026-12-15",
+  "method": "Every non-reprint card from Lorwyn Eclipsed through Reality Fracture (and their Commander decks) was checked against the 20 most recently updated Bracket 2-3 Hakbal decks on Moxfield and EDHREC's Hakbal pages, then filtered for Merfolk and explore. Game Changers excluded. Refreshed 2026-12-15 for Star Trek, Star Trek Commander and Mystery Booster Commander Edition: every new card was screened against the deck, then cross-checked against EDHREC's new-cards lists (commander page and main theme page) and the number of Archidekt decks for this commander that run it. Game Changers list as updated on 2026-12-14. Every pick from earlier sets now also shows how many Archidekt decks for this commander run it (Archidekt deck counts checked 2026-12-15).",
   "rules": [
     "Bracket 2-3",
     "No Game Changers"
   ],
-  "summary": "The Marvel sets gave Merfolk a lot: Attuma and both Namors are already the most-played new cards in recent Hakbal lists. Namor, Scourge of the Seas is especially good here because Hakbal puts +1/+1 counters on every Merfolk. The badge on each card counts the sources that include it; \"Claude's pick\" means no list runs it yet.",
+  "summary": "Star Trek update: Captain Kathryn Janeway makes every creature explore and Dr. Joseph M'Benga doubles the counters. The Marvel sets gave Merfolk a lot: Attuma and both Namors are already the most-played new cards in recent Hakbal lists. Namor, Scourge of the Seas is especially good here because Hakbal puts +1/+1 counters on every Merfolk. The badge on each card counts the sources that include it; \"Claude's pick\" means no list runs it yet.",
   "sets": [
     {
       "code": "edhrec",
@@ -1905,6 +1905,105 @@
       ]
     },
     {
+      "code": "trk",
+      "name": "Star Trek",
+      "released": "2026-11-13",
+      "note": "Star Trek and the four Star Trek Commander decks, released November 13, 2026. Every new card was checked against this deck's plan, EDHREC's new-cards lists for the commander and its main theme, and how many Archidekt decks for this commander run it.",
+      "picks": [
+        {
+          "name": "Captain Kathryn Janeway",
+          "tier": "strong",
+          "why": "Every creature you play explores when it enters, and you get an extra land drop for the lands explore finds. Each explore is also a +1/+1 counter on a Merfolk.",
+          "cut": "Ravenform",
+          "cutWhy": "situational removal",
+          "sources": [
+            {
+              "label": "EDHREC Hakbal: 76 of 7809 decks since release (1.0%)",
+              "url": "https://edhrec.com/commanders/hakbal-of-the-surging-soul",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 38 Hakbal decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Hakbal%20of%20the%20Surging%20Soul&cardName=Captain%20Kathryn%20Janeway&orderBy=-updatedAt",
+              "kind": "community"
+            }
+          ]
+        },
+        {
+          "name": "Dr. Joseph M'Benga",
+          "tier": "strong",
+          "why": "Doubles every counter you put on your creatures (explore and Hakbal's counters), and your creatures with counters get hexproof. Stacks with Hardened Scales and Branching Evolution.",
+          "cut": "Raise the Palisade",
+          "cutWhy": "narrow, and the deck has better interaction",
+          "sources": [
+            {
+              "label": "EDHREC Hakbal: 69 of 2954 decks since release (2.3%)",
+              "url": "https://edhrec.com/commanders/hakbal-of-the-surging-soul",
+              "kind": "community"
+            },
+            {
+              "label": "EDHREC Hakbal Merfolk theme: 8 of 252 decks",
+              "url": "https://edhrec.com/commanders/hakbal-of-the-surging-soul/merfolk",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 32 Hakbal decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Hakbal%20of%20the%20Surging%20Soul&cardName=Dr.%20Joseph%20M%27Benga&orderBy=-updatedAt",
+              "kind": "community"
+            }
+          ]
+        },
+        {
+          "name": "Lieutenant Hikaru Sulu",
+          "tier": "consider",
+          "why": "Explores whenever it becomes tapped, and {2}{U} makes a creature unblockable. Attacks next to Hakbal for an extra explore every turn.",
+          "cut": "Triton Shorestalker",
+          "cutWhy": "unblockable but does nothing else",
+          "sources": [
+            {
+              "label": "Archidekt: 2 Hakbal decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Hakbal%20of%20the%20Surging%20Soul&cardName=Lieutenant%20Hikaru%20Sulu&orderBy=-updatedAt",
+              "kind": "community"
+            }
+          ]
+        },
+        {
+          "name": "Shore Leave Planet",
+          "tier": "consider",
+          "why": "Island that enters tapped; late game {4}{U} turns it into a copy of one of your creatures until end of turn.",
+          "cut": "Island",
+          "cutWhy": "a basic with no upside",
+          "sources": [
+            {
+              "label": "EDHREC Hakbal: 24 of 2642 decks since release (0.9%)",
+              "url": "https://edhrec.com/commanders/hakbal-of-the-surging-soul",
+              "kind": "community"
+            },
+            {
+              "label": "EDHREC Hakbal Merfolk theme: 2 of 229 decks",
+              "url": "https://edhrec.com/commanders/hakbal-of-the-surging-soul/merfolk",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 19 Hakbal decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Hakbal%20of%20the%20Surging%20Soul&cardName=Shore%20Leave%20Planet&orderBy=-updatedAt",
+              "kind": "community"
+            }
+          ]
+        }
+      ],
+      "skipped": [
+        {
+          "name": "Grandmother Goby",
+          "reason": "Counters your own noncreature spells to make Merfolk, which turns off your removal and counterspells. In 13 Archidekt decks, but a poor fit for yours."
+        },
+        {
+          "name": "Chekov and McCoy",
+          "reason": "Card draw from counters, but no Hakbal list runs it."
+        }
+      ]
+    },
+    {
       "code": "msh",
       "name": "Marvel Super Heroes",
       "released": "2026-06",
@@ -1923,6 +2022,11 @@
               "label": "Moxfield: 9 of 20 recent Bracket 2-3 Hakbal lists",
               "url": "https://moxfield.com/decks/public?q=Hakbal",
               "kind": "community"
+            },
+            {
+              "label": "Archidekt: 436 Hakbal decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Hakbal%20of%20the%20Surging%20Soul&cardName=Attuma%2C%20Atlantean%20Warlord&orderBy=-updatedAt",
+              "kind": "community"
             }
           ],
           "cut": "Bred for the Hunt",
@@ -1937,6 +2041,11 @@
               "label": "Moxfield: 6 of 20 recent Bracket 2-3 Hakbal lists",
               "url": "https://moxfield.com/decks/public?q=Hakbal",
               "kind": "community"
+            },
+            {
+              "label": "Archidekt: 327 Hakbal decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Hakbal%20of%20the%20Surging%20Soul&cardName=Namor%20the%20Sub-Mariner&orderBy=-updatedAt",
+              "kind": "community"
             }
           ],
           "cut": "Summon: Leviathan",
@@ -1950,6 +2059,11 @@
             {
               "label": "Moxfield: 6 of 20 recent Bracket 2-3 Hakbal lists",
               "url": "https://moxfield.com/decks/public?q=Hakbal",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 310 Hakbal decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Hakbal%20of%20the%20Surging%20Soul&cardName=Namor%2C%20Scourge%20of%20the%20Seas&orderBy=-updatedAt",
               "kind": "community"
             }
           ],
@@ -1969,6 +2083,11 @@
             {
               "label": "Moxfield: 4 of 20 recent Bracket 2-3 Hakbal lists",
               "url": "https://moxfield.com/decks/public?q=Hakbal",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 247 Hakbal decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Hakbal%20of%20the%20Surging%20Soul&cardName=Daughter%20of%20the%20Deep&orderBy=-updatedAt",
               "kind": "community"
             }
           ],
@@ -1991,6 +2110,11 @@
               "label": "Moxfield: 3 of 20 recent Bracket 2-3 Hakbal lists",
               "url": "https://moxfield.com/decks/public?q=Hakbal",
               "kind": "community"
+            },
+            {
+              "label": "Archidekt: 181 Hakbal decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Hakbal%20of%20the%20Surging%20Soul&cardName=Harmonized%20Trio%20//%20Brainstorm&orderBy=-updatedAt",
+              "kind": "community"
             }
           ],
           "cut": "Inspiring Call",
@@ -2005,8 +2129,15 @@
               "label": "Moxfield: 3 of 20 recent Bracket 2-3 Hakbal lists",
               "url": "https://moxfield.com/decks/public?q=Hakbal",
               "kind": "community"
+            },
+            {
+              "label": "Archidekt: 117 Hakbal decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Hakbal%20of%20the%20Surging%20Soul&cardName=Turbulent%20Wilderness&orderBy=-updatedAt",
+              "kind": "community"
             }
-          ]
+          ],
+          "cut": "Forest",
+          "cutWhy": "a basic with no upside"
         }
       ]
     },
@@ -2024,6 +2155,11 @@
               "label": "Moxfield: 3 of 20 recent Bracket 2-3 Hakbal lists",
               "url": "https://moxfield.com/decks/public?q=Hakbal",
               "kind": "community"
+            },
+            {
+              "label": "Archidekt: 100 Hakbal decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Hakbal%20of%20the%20Surging%20Soul&cardName=Chronicle%20of%20Victory&orderBy=-updatedAt",
+              "kind": "community"
             }
           ],
           "cut": "Overwhelming Stampede",
@@ -2037,6 +2173,11 @@
             {
               "label": "Moxfield: 2 of 20 recent Bracket 2-3 Hakbal lists",
               "url": "https://moxfield.com/decks/public?q=Hakbal",
+              "kind": "community"
+            },
+            {
+              "label": "Archidekt: 115 Hakbal decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Hakbal%20of%20the%20Surging%20Soul&cardName=Silvergill%20Mentor&orderBy=-updatedAt",
               "kind": "community"
             }
           ],
@@ -2052,8 +2193,15 @@
               "label": "Moxfield: 3 of 20 recent Bracket 2-3 Hakbal lists",
               "url": "https://moxfield.com/decks/public?q=Hakbal",
               "kind": "community"
+            },
+            {
+              "label": "Archidekt: 200 Hakbal decks run it",
+              "url": "https://archidekt.com/search/decks?commanderName=Hakbal%20of%20the%20Surging%20Soul&cardName=Eclipsed%20Realms&orderBy=-updatedAt",
+              "kind": "community"
             }
-          ]
+          ],
+          "cut": "Island",
+          "cutWhy": "a basic with no upside"
         }
       ]
     }
